@@ -40,6 +40,19 @@ Here we will examine various document representations and an algorithm to retrie
 ###Recommending Products
 This is something we see a lot. Using this Amazon recommends products. YouTube recommends movies etc.
 Here we will build such a recommender system using a variety of techniques, and explore their trade-offs. 
+* Building a recommender system via classification
+* Collaborative filtering: People who bought this also bought
+* Effect of popular items
+* Normalizing co-occurrence matrices and leveraging purchase histories
+* The matrix completion task
+* Recommendations from known user/item features
+* Predictions in matrix form
+* Discovering hidden structure by matrix factorization
+* Optimal recommenders
+* Recommender systems ML block diagram
+
+> Loading and exploring song data. Creating & evaluating a popularity-based song recommender. Creating & evaluating a personalized song recommender. Using precision-recall to compare recommender models
+
 
 ###Deep Learning - Case: Searching for Images
 In this case study we will be searching for images, learn how layers of neural networks provide very descriptive (non-linear) features that provide impressive performance in image classification and retrieval tasks. We will then construct deep features, a transfer learning technique that allows you to use deep learning very easily, even when we have little data to train the model.
