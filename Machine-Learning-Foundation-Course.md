@@ -38,5 +38,8 @@ Create models that predict a class (positive/negative sentiment) from input feat
 Here we will examine various document representations and an algorithm to retrieve the most similar subset.
 
 ###Recommending Products
+This is something we see a lot. Using this Amazon recommends products. YouTube recommends movies etc.
+Here we will build such a recommender system using a variety of techniques, and explore their trade-offs. 
 
 ###Deep Learning - Case: Searching for Images
+In this case study we will be searching for images, learn how layers of neural networks provide very descriptive (non-linear) features that provide impressive performance in image classification and retrieval tasks. We will then construct deep features, a transfer learning technique that allows you to use deep learning very easily, even when we have little data to train the model.
