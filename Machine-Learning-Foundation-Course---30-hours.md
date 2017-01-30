@@ -3,6 +3,7 @@ This is fundamental machine learning course. Candidates are expected to be inter
 
 ###Introduction & Getting ready with tools
 * Introduction to Machine Learning
+* Basic Statistics
 * Anaconda
 * Jupyter
 * Introducing Graphlab
