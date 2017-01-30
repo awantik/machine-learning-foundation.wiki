@@ -1,4 +1,4 @@
-##About Course
+##About Course - 30 hours
 This is fundamental machine learning course. Candidates are expected to be intermediate in Python & Statistics. Though wherever required all information will be provided.
 
 ###Introduction & Getting ready with tools
