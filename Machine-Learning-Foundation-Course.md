@@ -10,7 +10,8 @@
 * SGraph
 * TimeSeries
 
-###Regression- Case Study: Predicting House Prices
+###Regression - Case Study: Predicting House Prices
+Here we will create models that predict a continuous value (price) from input features (square footage, number of bedrooms and bathrooms,...). Applications using this - predicting health outcomes in medicine, stock prices in finance, and power usage in high-performance computing, to analyzing which regulators are important for gene expression.
 * Linear Regression
 * Higher order effects
 * Evaluating overfitting via training/test split
@@ -20,4 +21,16 @@
 * Regression ML product design diagram
 * **Practical : Loading sale data. Create model using linear regression. Evaluating error. Using predicted model, predict price of few houses.** 
 
-  
+###Classification - Case Study: Analyzing Sentiment
+Create models that predict a class (positive/negative sentiment) from input features (text of the reviews, user profile information. Applications using this - ad targeting, spam detection, medical diagnosis and image classification.
+* Linear classifiers
+* Decision boundaries
+* Training and evaluating a classifier
+* What's a good accuracy?
+* False positives, false negatives, and confusion matrices
+* Learning curves
+* Class probabilities  
+* **Practical : Loading & exploring product review data. Exploring the most popular product. Evaluating a classifier. Applying model to find most positive & negative reviews for a product. Exploring the most positive & negative aspects of a product**
+
+###Clustering and Similarity - Retrieving Documents
+Here we will examine various document representations and an algorithm to retrieve the most similar subset.
