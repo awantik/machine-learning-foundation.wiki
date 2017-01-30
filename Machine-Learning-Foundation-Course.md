@@ -1,3 +1,6 @@
+##About Course
+This is fundamental machine learning course. Candidates are expected to be intermediate in Python & Statistics. Though wherever required all information will be provided.
+
 ###Introduction & Getting ready with tools
 * Introduction to Machine Learning
 * Anaconda
@@ -36,6 +39,15 @@ Create models that predict a class (positive/negative sentiment) from input feat
 
 ###Clustering and Similarity - Case: Retrieving Documents
 Here we will examine various document representations and an algorithm to retrieve the most similar subset.
+* Clustering & measuring similarity
+* Word count representation for measuring similarity
+* Prioritizing important words
+* Retrieving similar documents using nearest neighbor search
+* Clustering documents task overview
+* k-means: A clustering algorithm
+
+> Practical : Loading & exploring Wikipedia data. Exploring word counts. Computing distances between Wikipedia articles. Building & exploring a nearest neighbors model for Wikipedia articles
+
 
 ###Recommending Products
 This is something we see a lot. Using this Amazon recommends products. YouTube recommends movies etc.
