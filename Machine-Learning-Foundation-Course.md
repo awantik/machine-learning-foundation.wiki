@@ -31,7 +31,12 @@ Create models that predict a class (positive/negative sentiment) from input feat
 * False positives, false negatives, and confusion matrices
 * Learning curves
 * Class probabilities  
-* **Practical : Loading & exploring product review data. Exploring the most popular product. Evaluating a classifier. Applying model to find most positive & negative reviews for a product. Exploring the most positive & negative aspects of a product**
 
-###Clustering and Similarity - Retrieving Documents
+> Practical : Loading & exploring product review data. Exploring the most popular product. Evaluating a classifier. Applying model to find most positive & negative reviews for a product. Exploring the most positive & negative aspects of a product
+
+###Clustering and Similarity - Case: Retrieving Documents
 Here we will examine various document representations and an algorithm to retrieve the most similar subset.
+
+###Recommending Products
+
+###Deep Learning - Case: Searching for Images
