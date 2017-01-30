@@ -19,7 +19,7 @@ Here we will create models that predict a continuous value (price) from input fe
 * Adding other features
 * More examples on regression
 * Regression ML product design diagram
-* **Practical : Loading sale data. Create model using linear regression. Evaluating error. Using predicted model, predict price of few houses.** 
+> **Practical : Loading sale data. Create model using linear regression. Evaluating error. Using predicted model, predict price of few houses.** 
 
 ###Classification - Case Study: Analyzing Sentiment
 Create models that predict a class (positive/negative sentiment) from input features (text of the reviews, user profile information. Applications using this - ad targeting, spam detection, medical diagnosis and image classification.
