@@ -51,8 +51,18 @@ Here we will build such a recommender system using a variety of techniques, and 
 * Optimal recommenders
 * Recommender systems ML block diagram
 
-> Loading and exploring song data. Creating & evaluating a popularity-based song recommender. Creating & evaluating a personalized song recommender. Using precision-recall to compare recommender models
+> Practical : Loading and exploring song data. Creating & evaluating a popularity-based song recommender. Creating & evaluating a personalized song recommender. Using precision-recall to compare recommender models
 
 
 ###Deep Learning - Case: Searching for Images
 In this case study we will be searching for images, learn how layers of neural networks provide very descriptive (non-linear) features that provide impressive performance in image classification and retrieval tasks. We will then construct deep features, a transfer learning technique that allows you to use deep learning very easily, even when we have little data to train the model.
+* What is a visual product recommender?
+* Learning very non-linear features with neural networks
+* Application of deep learning to computer vision
+* Deep learning performance
+* Demo of deep learning model on ImageNet data
+* Other examples of deep learning in computer vision
+* Challenges of deep learning
+* Deep Features
+
+> Practical : Loading image data. Creating a nearest neighbors model for image retrieval. Querying the nearest neighbors model to retrieve images. Querying for the most similar images for car image. 
