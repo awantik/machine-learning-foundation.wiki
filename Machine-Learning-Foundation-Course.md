@@ -5,6 +5,9 @@ This is fundamental machine learning course. Candidates are expected to be inter
 * Introduction to Machine Learning
 * Basic Statistics
 * Anaconda
+* NumPy
+* Pandas
+* Matplotlib
 * Jupyter
 * Introducing Graphlab
 
